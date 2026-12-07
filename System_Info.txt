@@ -1,0 +1,17 @@
+DETECTIVE INVESTIGATION SYSTEM
+
+Project Name: Detective Investigation System
+
+Purpose:
+This project is developed using Java and Object-Oriented Programming concepts.
+
+Main Features:
+1. Manage detective information.
+2. Manage investigation records.
+3. Maintain case-related information.
+
+Technology Used:
+Java
+Object-Oriented Programming
+
+Project Status: Development
